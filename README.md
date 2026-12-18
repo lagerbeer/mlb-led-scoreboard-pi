@@ -187,3 +187,7 @@ Both the manual-screen-override dispatch and the auto-rotation dispatch in `run(
 - [MLB-LED-Scoreboard](https://github.com/MLB-LED-Scoreboard/mlb-led-scoreboard) - the standings and no-hitter/perfect-game indicator features were inspired by this project's design
 - [ColinWaddell/FlightTracker](https://github.com/ColinWaddell/FlightTracker) - the flight screen's approach (using the unofficial FlightRadar24 API for nearby-aircraft data) is inspired by this project, though the fetch/render code here is a from-scratch, much simpler implementation sized for this panel rather than a port of FlightTracker's own scene framework
 - [feram18/led-stock-ticker](https://github.com/feram18/led-stock-ticker) - the stock screen's layout (market-status bar, company name row, edge-to-edge trend-colored chart) is adapted from this project, also built for a 128x64 panel
+
+## License
+
+[MIT](LICENSE) © 2026 lagerbeer
